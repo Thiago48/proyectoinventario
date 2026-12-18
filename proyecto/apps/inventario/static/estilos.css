@@ -1,0 +1,23 @@
+/* Estilos básicos de la interfaz */
+body{font-family:Arial,sans-serif;max-width:1000px;margin:20px auto;padding:0 10px;background:#f4f6f8;color:#222}
+h1 small{font-size:.45em;color:#666}
+.panel{background:#fff;padding:15px;border-radius:8px;box-shadow:0 1px 3px #0002;margin-bottom:15px;flex:1}
+.columnas{display:flex;gap:15px;flex-wrap:wrap}
+label{display:block;margin:6px 0;font-size:.9em}
+label input[type=text],label input[type=number]{display:block;width:100%;padding:6px;box-sizing:border-box}
+label.check{display:flex;gap:6px;align-items:center}
+button{padding:7px 14px;border:0;border-radius:4px;background:#2563eb;color:#fff;cursor:pointer;margin:4px 2px}
+button.secundario{background:#6b7280}
+button.peligro{background:#dc2626}
+table{width:100%;border-collapse:collapse;margin-top:10px}
+th,td{padding:8px;border-bottom:1px solid #ddd;text-align:left}
+.tarjetas{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:15px}
+.tarjeta{background:#fff;padding:10px 16px;border-radius:8px;box-shadow:0 1px 3px #0002;flex:1;text-align:center}
+.tarjeta b{display:block;font-size:1.5em}
+.bajo{color:#dc2626;font-weight:bold}
+.ok{color:#16a34a}
+#mensaje{padding:10px;border-radius:6px;margin-bottom:10px}
+#mensaje.exito{background:#dcfce7}
+#mensaje.fallo{background:#fee2e2}
+.oculto{display:none}
+#buscar{width:100%;padding:6px;box-sizing:border-box}

@@ -1,0 +1,7 @@
+{
+  "STOCK_MINIMO": 45,
+  "MAX_PRODUCTOS": 100,
+  "REQUIERE_API_KEY": false,
+  "API_KEY": "clave-secreta-123",
+  "MODO_MANTENIMIENTO": false
+}

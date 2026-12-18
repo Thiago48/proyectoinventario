@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!-- Página principal. py4web (motor yatl) sustituye [[=api_base]] por la URL de la API. -->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Inventario - Miniproyecto API REST</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="static/estilos.css">
+</head>
+<body data-api="[[=api_base]]">
+  <h1>📦 Inventario de Tienda <small>(API REST con py4web)</small></h1>
+
+  <!-- Mensajes de éxito / error devueltos por la API -->
+  <div id="mensaje" class="oculto"></div>
+
+  <!-- ESTADÍSTICAS: GET /api/estadisticas -->
+  <section id="stats" class="tarjetas"></section>
+
+  <div class="columnas">
+    <!-- FORMULARIO: entrada manual de datos (POST / PUT) -->
+    <section class="panel">
+      <h2 id="titulo-form">Nuevo producto</h2>
+      <input type="hidden" id="f-id">
+      <label>Nombre <input id="f-nombre" type="text"></label>
+      <label>Categoría <input id="f-categoria" type="text" value="General"></label>
+      <label>Precio <input id="f-precio" type="number" step="0.01" min="0" value="0"></label>
+      <label>Stock <input id="f-stock" type="number" min="0" value="0"></label>
+      <button id="btn-guardar">Guardar</button>
+      <button id="btn-cancelar" class="secundario">Cancelar</button>
+    </section>
+
+    <!-- CONFIGURACIÓN DEL SERVIDOR: GET / PUT /api/config -->
+    <section class="panel">
+      <h2>⚙️ Configuración del servidor</h2>
+      <label>STOCK_MINIMO <input id="c-stock" type="number" min="0"></label>
+      <label>MAX_PRODUCTOS <input id="c-max" type="number" min="0"></label>
+      <label class="check"><input id="c-key" type="checkbox"> REQUIERE_API_KEY</label>
+      <label class="check"><input id="c-mant" type="checkbox"> MODO_MANTENIMIENTO</label>
+      <button id="btn-config">Aplicar configuración</button>
+      <hr>
+      <label>Mi API key (se envía como cabecera X-API-KEY)
+        <input id="api-key" type="text" placeholder="clave-secreta-123"></label>
+    </section>
+  </div>
+
+  <!-- LISTADO: salida de datos (GET /api/productos) con búsqueda -->
+  <section class="panel">
+    <h2>Productos</h2>
+    <input id="buscar" type="text" placeholder="Buscar por nombre...">
+    <table>
+      <thead><tr><th>ID</th><th>Nombre</th><th>Categoría</th><th>Precio</th><th>Stock</th><th>Estado</th><th>Acciones</th></tr></thead>
+      <tbody id="tabla"></tbody>
+    </table>
+  </section>
+
+  <script src="static/app.js"></script>
+</body>
+</html>

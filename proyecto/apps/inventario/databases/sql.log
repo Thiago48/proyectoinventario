@@ -1,0 +1,9 @@
+timestamp: 2026-12-15T17:50:42.800970
+CREATE TABLE "producto"(
+    "id" INTEGER PRIMARY KEY AUTOINCREMENT,
+    "nombre" CHAR(100),
+    "categoria" CHAR(50),
+    "precio" DOUBLE,
+    "stock" INTEGER
+);
+success!
